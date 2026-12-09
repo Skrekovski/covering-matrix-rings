@@ -1,0 +1,9 @@
+q  kappa  witness (matrices [[a,b],[c,d]] as a,b,c,d)   time
+2    3    0000 0010 1001   0.0s (4 SAT calls)
+3    5    0000 0002 0010 0020 1001   0.0s (8 SAT calls)
+4    7    0000 0002 0003 0010 0020 0030 1001   109.5s (12 SAT calls)
+total time 109.6s
+
+real	1m50.079s
+user	1m48.845s
+sys	0m0.692s

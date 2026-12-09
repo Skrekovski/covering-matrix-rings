@@ -1,0 +1,34 @@
+canon: rank 1: |H_r|=3200, 12 orbits on M_n
+canon: rank 2: |H_r|=960, 30 orbits on M_n
+r=1 R1=2 done: nodes 92276727 leaves 779466 classes 105  147.7s
+r=1 R1=3 done: nodes 95357251 leaves 787362 classes 105  155.7s
+r=1 R1=4 done: nodes 96369387 leaves 789938 classes 105  158.2s
+r=1 R1=5 done: nodes 107190520 leaves 822367 classes 105  183.9s
+r=1 R1=30 done: nodes 109854553 leaves 822367 classes 105  189.9s
+r=1 R1=125 done: nodes 110986056 leaves 822367 classes 105  192.3s
+r=1 R1=126 done: nodes 111527428 leaves 822367 classes 105  193.2s
+r=1 R1=127 done: nodes 111681498 leaves 823042 classes 105  193.5s
+r=1 R1=128 done: nodes 111704880 leaves 823042 classes 105  193.5s
+r=1 R1=129 done: nodes 111707773 leaves 823042 classes 105  193.5s
+menum q=5 N=2 k=9 r=1: leaves 823042
+r=2 R1=31 done: nodes 111754369 leaves 823042 classes 105  193.6s
+r=2 R1=32 done: nodes 111777984 leaves 823042 classes 105  193.6s
+r=2 R1=33 done: nodes 111797047 leaves 823042 classes 105  193.6s
+r=2 R1=34 done: nodes 111810688 leaves 823042 classes 105  193.6s
+r=2 R1=35 done: nodes 111819763 leaves 823042 classes 105  193.7s
+r=2 R1=36 done: nodes 111827123 leaves 823042 classes 105  193.7s
+r=2 R1=37 done: nodes 111830124 leaves 823042 classes 105  193.7s
+r=2 R1=38 done: nodes 111832355 leaves 823042 classes 105  193.7s
+r=2 R1=40 done: nodes 111833880 leaves 823042 classes 105  193.7s
+r=2 R1=41 done: nodes 111834953 leaves 823042 classes 105  193.7s
+r=2 R1=42 done: nodes 111835513 leaves 823042 classes 105  193.7s
+r=2 R1=44 done: nodes 111835729 leaves 823042 classes 105  193.7s
+r=2 R1=45 done: nodes 111836031 leaves 823042 classes 105  193.7s
+r=2 R1=46 done: nodes 111836051 leaves 823042 classes 105  193.7s
+r=2 R1=48 done: nodes 111836070 leaves 823042 classes 105  193.7s
+r=2 R1=49 done: nodes 111836079 leaves 823042 classes 105  193.7s
+r=2 R1=252 done: nodes 111836081 leaves 823042 classes 105  193.7s
+r=2 R1=378 done: nodes 111836082 leaves 823042 classes 105  193.7s
+r=2 R1=504 done: nodes 111836082 leaves 823042 classes 105  193.7s
+menum q=5 N=2 k=9 r=2: leaves 0
+menum q=5 N=2 k=9: nodes 111836082 leaves 823042 orbits 105 time 193.7s

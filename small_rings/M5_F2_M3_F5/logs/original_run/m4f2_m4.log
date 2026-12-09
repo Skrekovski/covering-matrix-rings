@@ -1,0 +1,23 @@
+nf q=2 n=4 m=4 kappa_N=4 mergebudget=0 cfg=cfg/sets_m3f2_k4.txt range 0..1073741824 (NP=512 W=8 BALLT=1)
+cfg 0 [0 17 11 282] R:8(82) G:8(82) J:37 nodes, hyp0-solutions 15, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 1 [0 1 10 68] R:12(77) G:12(77) J:41 nodes, hyp0-solutions 23, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 2 [0 17 12 29] R:8(82) G:1(75) J:16 nodes, hyp0-solutions 8, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 3 [0 273 94 172] R:1(75) G:1(75) J:5 nodes, hyp0-solutions 1, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 4 [0 17 12 474] R:8(82) G:1(75) J:16 nodes, hyp0-solutions 8, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 5 [0 17 11 26] R:41(115) G:41(115) J:592 nodes, hyp0-solutions 81, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 6 [0 17 11 28] R:9(83) G:2(76) J:20 nodes, hyp0-solutions 10, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 7 [0 17 98 123] R:1(75) G:1(75) J:5 nodes, hyp0-solutions 1, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 8 [0 1 10 84] R:8(73) G:8(73) J:22 nodes, hyp0-solutions 16, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 9 [0 1 12 2] R:20(71) G:1(53) J:37 nodes, hyp0-solutions 20, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 10 [0 1 10 96] R:1(66) G:8(73) J:13 nodes, hyp0-solutions 8, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 11 [0 1 10 98] R:1(66) G:8(73) J:13 nodes, hyp0-solutions 8, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 12 [0 17 267 286] R:8(82) G:1(75) J:16 nodes, hyp0-solutions 8, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 13 [0 17 267 282] R:8(82) G:8(82) J:37 nodes, hyp0-solutions 15, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 14 [0 1 10 12] R:12(77) G:1(66) J:19 nodes, hyp0-solutions 12, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 15 [0 10 1 17] R:3(68) G:3(68) J:14 nodes, hyp0-solutions 7, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 16 [0 10 1 19] R:4(69) G:4(69) J:23 nodes, hyp0-solutions 9, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 17 [0 1 10 20] R:8(73) G:2(67) J:15 nodes, hyp0-solutions 10, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 18 [0 1 2 84] R:16(67) G:1(53) J:25 nodes, hyp0-solutions 16, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 19 [0 1 84 85] R:1(66) G:1(66) J:5 nodes, hyp0-solutions 1, coverings 0 newclasses-total 0  time 0.00+0.00s
+cfg 20 [0 1 2 4] R:51(102) G:1(53) J:86 nodes, hyp0-solutions 51, coverings 0 newclasses-total 0  time 0.00+0.00s
+DONE q=2 n=4 m=4 cfgs 0..20: J-nodes 1057 hyp0-solutions 328 leaf-rejected 328 coverings 0 classes(CANON) 0 time 0.0s

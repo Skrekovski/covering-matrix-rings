@@ -1,0 +1,9 @@
+# build products
+*.aux
+*.synctex.gz
+__pycache__/
+*.pyc
+*.o
+.DS_Store
+small_rings/M5_F2_M3_F5/bin/
+small_rings/M5_F2_M3_F5/out/

@@ -1,0 +1,3 @@
+nf q=2 n=5 m=6 kappa_N=5 mergebudget=1 cfg=cfg/cfg_m4f2_m6_c1.txt range 0..50 (NP=65536 W=1024 BALLT=0)
+COVERING verify=1: 16777216 16777217 16812168 16778498 16777252 17825792  [sig rho gam u: (0,0,0,1) (1,0,0,1) (4680,0,0,1) (386,0,0,1) (20,0,0,1) (0,1,0,1)]
+STOP

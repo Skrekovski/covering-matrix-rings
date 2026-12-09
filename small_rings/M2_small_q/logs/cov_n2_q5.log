@@ -1,0 +1,2 @@
+$ cov 2 5 8   (M3_F3/program_A/cov.c)
+RESULT n=2 q=5 m=8 r=1..2: NO COVERING  (nodes3=33 nodes4=2002 leaves=609822734 found=0 time=21.9s)

@@ -1,0 +1,7 @@
+canon: rank 1: |H_r|=1152, 10 orbits on M_n
+canon: rank 2: |H_r|=192, 19 orbits on M_n
+canon: rank 3: |H_r|=336, 14 orbits on M_n
+menum q=2 N=3 k=5 r=1: leaves 13913
+menum q=2 N=3 k=5 r=2: leaves 15878
+menum q=2 N=3 k=5 r=3: leaves 0
+menum q=2 N=3 k=5: nodes 82618 leaves 29791 orbits 2203 time 1.0s

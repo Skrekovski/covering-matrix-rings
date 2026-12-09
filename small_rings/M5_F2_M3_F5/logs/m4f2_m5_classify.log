@@ -1,0 +1,6 @@
+canon: rank 1: |H_r|=3612672, 14 orbits on M_n
+canon: rank 2: |H_r|=110592, 35 orbits on M_n
+canon: rank 3: |H_r|=21504, 49 orbits on M_n
+canon: rank 4: |H_r|=40320, 34 orbits on M_n
+init 23.9s
+classify q=2 n=4: 1169 input sets, 596 orbits, errors 0, time 42.3s
